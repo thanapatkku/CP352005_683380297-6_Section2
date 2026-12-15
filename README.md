@@ -25,14 +25,15 @@
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟡 In Progress | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
-| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS03** | Assignment 3: Switching & VLANs | PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS03/) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/LAB) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB03** | Lab 3: MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
